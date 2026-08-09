@@ -1,0 +1,55 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.app {
+  text-align: center;
+}
+
+header {
+  background: #c025eb;
+  color: white;
+  padding: 30px;
+}
+
+header h1 {
+  margin: 0 0 10px;
+}
+
+.employee-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+}
+
+.employee-card {
+  background: white;
+  width: 280px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px #ccc;
+  text-align: left;
+}
+
+.employee-card h2 {
+  color: #ea3267;
+  text-align: center;
+}
+
+.employee-card p {
+  margin: 12px 0;
+}
+
+footer {
+  background: #222;
+  color: white;
+  padding: 20px;
+}
